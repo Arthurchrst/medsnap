@@ -1,0 +1,58 @@
+{
+    "paramex": {
+        "name": "Paramex",
+        "ingredients": "Paracetamol 250mg, Propyphenazone 150mg, Caffeine 50mg, Dexchlorpheniramine Maleate 1mg",
+        "purpose": "Meringankan sakit kepala dan sakit gigi.",
+        "dosage": "Dewasa dan anak > 12 thn: 2-3 x sehari 1 tablet.",
+        "warnings": "Hati-hati pada penderita gangguan hati. Dapat menyebabkan kantuk."
+    },
+    "paracetamol": {
+        "name": "Paracetamol",
+        "ingredients": "Paracetamol 500mg",
+        "purpose": "Meredakan nyeri (kepala, gigi) dan menurunkan demam.",
+        "dosage": "Dewasa: 1-2 tablet, 3-4 kali sehari. Maks 8 tablet/hari.",
+        "warnings": "Penggunaan jangka panjang dapat merusak hati."
+    },
+    "propyphenazone": {
+        "name": "Propyphenazone",
+        "ingredients": "Propyphenazone (Analgesik)",
+        "purpose": "Obat pereda nyeri dan peradangan (sering dikombinasikan dengan Paracetamol).",
+        "dosage": "Sesuai petunjuk pada kemasan brand (misal: Paramex).",
+        "warnings": "Hindari jika memiliki riwayat hipersensitivitas terhadap pirazolon."
+    },
+    "caffeine": {
+        "name": "Caffeine",
+        "ingredients": "Caffeine",
+        "purpose": "Meningkatkan efek analgesik (pereda nyeri) dari Paracetamol.",
+        "dosage": "Biasanya 32-65mg dalam satu tablet kombinasi.",
+        "warnings": "Dapat menyebabkan jantung berdebar atau sulit tidur."
+    },
+    "dexchlorpheniramine": {
+        "name": "Dexchlorpheniramine Maleate",
+        "ingredients": "Dexchlorpheniramine Maleate 1mg/2mg",
+        "purpose": "Antihistamin untuk alergi, pilek, dan gatal-gatal.",
+        "dosage": "Dewasa: 2mg setiap 4-6 jam.",
+        "warnings": "Menyebabkan kantuk berat. Jangan mengemudi setelah konsumsi."
+    },
+    "bodrex": {
+        "name": "Bodrex",
+        "ingredients": "Paracetamol 600mg, Caffeine 50mg",
+        "purpose": "Meredakan sakit kepala dan sakit gigi.",
+        "dosage": "Dewasa: 1 tablet, 3-4 kali sehari.",
+        "warnings": "Jangan digunakan pada penderita gangguan fungsi hati berat."
+    },
+    "promag": {
+        "name": "Promag",
+        "ingredients": "Hydrotalcite 200mg, Magnesium Hydroxide 150mg, Simethicone 50mg",
+        "purpose": "Meredakan gejala sakit maag, asam lambung, dan kembung.",
+        "dosage": "Dewasa: 1-2 tablet, 3-4 kali sehari. Dikunyah.",
+        "warnings": "Tidak dianjurkan untuk penderita gangguan ginjal berat."
+    },
+    "antimo": {
+        "name": "Antimo",
+        "ingredients": "Dimenhydrinate 50mg",
+        "purpose": "Mengatasi mual, muntah, dan pusing karena mabuk perjalanan.",
+        "dosage": "Dewasa: 1 tablet (50mg), setengah jam sebelum bepergian.",
+        "warnings": "Dapat menyebabkan kantuk. Hindari minuman beralkohol."
+    }
+}

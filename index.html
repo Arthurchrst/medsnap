@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedSnap - Smart Pill Identifier</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@4/dist/tesseract.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>MedSnap</h1>
+        <p>Smart Pill & Dosage Identifier</p>
+    </header>
+
+    <main>
+        <section id="pc-view" class="hidden">
+            <h2>Scan to open on your phone</h2>
+            <p>Use your phone's camera to scan this QR code and take a picture of your medication.</p>
+            <div id="qrcode"></div>
+        </section>
+
+        <section id="mobile-view" class="hidden">
+            <h2>Scan Medication</h2>
+            <div class="camera-container">
+                <video id="camera-stream" autoplay playsinline></video>
+                <div class="targeting-box"></div>
+            </div>
+            <button id="capture-btn">Snap Photo</button>
+            
+            <canvas id="snapshot" class="hidden"></canvas>
+            
+            <div id="results" class="hidden">
+                <h3>Scanning Results...</h3>
+                <p id="ocr-text">Reading label...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
